@@ -36,19 +36,20 @@ Week-3-Single-Agent-with-Tools/
 │   ├── test_tools.py
 │   └── test_agent_integration.py
 │
-├── .env
 ├── .gitignore
 ├── pytest.ini
 ├── requirements.txt
 └── README.md
 ```
 
+**Note:** The `.env` file is created locally and is intentionally excluded from version control.
+
 ## Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/lekhyasriv/Week-3-Single-Agent-with-Tools.git
 cd Week-3-Single-Agent-with-Tools
 ```
 
@@ -58,9 +59,10 @@ cd Week-3-Single-Agent-with-Tools
 python3 -m venv .venv
 ```
 
-Activate it:
+Activate the virtual environment:
 
 **macOS / Linux**
+
 ```bash
 source .venv/bin/activate
 ```
@@ -105,18 +107,21 @@ Open the local URL displayed in the terminal to interact with the agent.
 ### Example Interactions
 
 **Calculator**
+
 ```text
 User: Calculate 458 * 29
-Agent: The result is 13282.
+Agent: The result is 13,282.
 ```
 
 **Word Counter**
+
 ```text
 User: Count the words in "Hello world from Python"
 Agent: The text contains 4 words.
 ```
 
 **Date and Time**
+
 ```text
 User: What is the current date and time in Tokyo?
 Agent: Returns the current date and time in the Asia/Tokyo timezone.
