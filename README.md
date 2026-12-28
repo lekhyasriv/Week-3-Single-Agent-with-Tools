@@ -165,4 +165,4 @@ Integration tests require a valid Gemini API key and an internet connection.
 
 ## Project Goal
 
-The goal of this project is to build a single AI agent capable of selecting and invoking Python tools based on user intent, while maintaining reliable tool execution, input validation, and test coverage.
+The goal of this project is to build a single AI agent capable of selecting and invoking Python tools based on user intent, while maintaining reliable tool execution
